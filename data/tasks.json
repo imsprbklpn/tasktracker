@@ -1,0 +1,28 @@
+[
+  {
+    "id": "db95630a-5a27-4094-8f88-e651f06aa843",
+    "title": "пить",
+    "date": "2026-05-05T18:51",
+    "category": "High",
+    "description": "",
+    "tags": [
+      "Health"
+    ],
+    "done": true,
+    "reminded": false,
+    "createdAt": 1779198717048
+  },
+  {
+    "id": "02c7dc94-3529-47b8-8d55-43413297c7c6",
+    "title": "пить воду",
+    "date": "2026-05-27T18:39",
+    "category": "Low",
+    "description": "",
+    "tags": [
+      "Personal"
+    ],
+    "done": false,
+    "reminded": false,
+    "createdAt": 1779197958708
+  }
+]

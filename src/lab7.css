@@ -1,0 +1,147 @@
+/* Task card (compound components) */
+.taskCard {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  padding: 14px;
+  backdrop-filter: blur(10px);
+  transition: transform 0.14s ease;
+}
+
+.taskCard:hover {
+  transform: translateY(-2px);
+}
+
+.taskCardDone {
+  opacity: 0.7;
+}
+
+.taskCardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.taskCardMeta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.taskCardExpandBtn {
+  padding: 4px 10px !important;
+  font-size: 12px !important;
+  min-width: 32px;
+}
+
+.taskCardBody {
+  margin-bottom: 12px;
+}
+
+.taskCardTitle {
+  font-weight: 800;
+  font-size: 15px;
+  margin-bottom: 6px;
+}
+
+.taskCardDesc {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.5;
+  margin-top: 6px;
+}
+
+.taskCardDate {
+  font-size: 12px;
+  color: var(--muted);
+  font-weight: 600;
+  margin-top: 6px;
+}
+
+.taskCardFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+}
+
+/* Access denied */
+.accessDenied {
+  text-align: center;
+  padding: 80px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.accessDeniedIcon {
+  font-size: 15px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  line-height: 1;
+}
+
+.accessDeniedTitle {
+  font-size: 28px;
+  font-weight: 900;
+  margin: 0;
+}
+
+.accessDeniedSub {
+  color: var(--muted);
+  font-weight: 600;
+  max-width: 360px;
+}
+
+/* Hybrid form badges */
+.hybridFormNote {
+  font-size: 12px;
+  color: var(--muted);
+  font-weight: 600;
+  padding: 8px 12px;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.6);
+  border: 1px solid var(--border);
+}
+
+.hybridBadge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.hybridBadge.controlled {
+  background: rgba(181, 101, 140, 0.18);
+  color: var(--accent);
+  border: 1px solid rgba(181, 101, 140, 0.3);
+}
+
+.hybridBadge.uncontrolled {
+  background: rgba(234, 179, 8, 0.15);
+  color: #854d0e;
+  border: 1px solid rgba(234, 179, 8, 0.3);
+}
+
+/* Error banner */
+.errorBanner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  border-radius: 14px;
+  background: rgba(254,226,226,0.7);
+  border: 1px solid rgba(220,38,38,0.2);
+  color: #dc2626;
+  font-weight: 700;
+  margin-top: 12px;
+}
